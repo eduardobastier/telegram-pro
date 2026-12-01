@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.3.4
+- Base atualizada para o Telegram 13.3.1 (7346)
+- Uploads mais rápidos para quem tem Premium (envio em 8 conexões)
+- Nova opção "Parar localização ao vivo" no menu da mensagem
+- Correções na transcrição de áudios
+- Todos os recursos do Telegram Pro mantidos
+
 ## v1.3.3
 - Base atualizada para o Telegram 13.1.1
 - Todos os recursos do Telegram Pro mantidos
